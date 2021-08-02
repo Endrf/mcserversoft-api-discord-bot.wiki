@@ -1,6 +1,6 @@
 ## Errors
 ## Incorrect API URL:
-#### If you have an incorrect API URL it will show the response below when executing any command that requires the API INCLUDING -apistatus
+#### If you have an incorrect API URL it will show the error below when executing any command that requires the API INCLUDING -apistatus
 <img src="https://i.imgur.com/0ZoPTEF.png" alt="MCSS Logo" width="20%" height="20%" align="left">
 <img src="https://i.imgur.com/5RDkLmD.png" alt="MCSS Logo" width="20%" height="20%" align="left">
 <br clear="all">
