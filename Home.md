@@ -12,3 +12,7 @@
   ### Use at your own risk
 ## Screenshot
 <img src="https://i.imgur.com/uhiwJda.png" alt="Screenshot" align="center">
+
+## Credits
+  ### Endrf: Original creater and does a lot of the coding.
+  ### PhilipFV: Does the actual coding and knows way more than I do.
