@@ -8,6 +8,7 @@
 #### Reasons:
 ##### - Typed in the wrong API URL (mssURL and mcssPort) in config.json
 ##### - Didn't port-forward MCSS correctly
+##### - Did not enable MCSS API or not using latest dev build of MCSS
 
 ## Incorrect User Credentials:
 #### If you have incorrect User Credentials it will show the error below when executing any command that requires the API EXCEPT FOR -apistatus
